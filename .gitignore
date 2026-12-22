@@ -1,0 +1,24 @@
+# Local environment
+.venv/
+.uv-cache/
+.uv-python/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Cloned benchmark, cached data and local runs
+/memory_agent_benchmark/
+/articles/
+/processed_data/
+/work/
+/results/
+/figures/
+/tests/
+
+# Local instructions and original assignment
+/.agents/
+/*.docx
+/*.zip

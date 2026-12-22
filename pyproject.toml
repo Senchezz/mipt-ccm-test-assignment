@@ -1,0 +1,47 @@
+[project]
+name = "ccm-mipt-ttl"
+version = "0.1.0"
+description = "Controlled test-time learning experiments on MemoryAgentBench"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "datasets>=4,<5",
+    "editdistance>=0.8.1",
+    "filelock>=4.7.0",
+    "httpx>=0.29.0",
+    "huggingface-hub>=0.36,<1",
+    "langchain-core>=1.9.6",
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "openai>=3.74.1",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "pyyaml>=6.0.5",
+    "rank-bm25>=0.2.2",
+    "rouge-score>=0.1.2",
+    "tiktoken>=0.14.0",
+    "tokenizers>=0.22,<0.24",
+    "torch>=2.16.0",
+    "tqdm>=4.70.2",
+    "transformers>=4.51,<5",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.7.0",
+    "nbconvert>=7.18.0",
+    "pytest>=9.2.0",
+]

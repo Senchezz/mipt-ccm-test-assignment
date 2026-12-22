@@ -1,0 +1,6 @@
+dataset,method,model,accuracy_pct,table,source
+Banking77,BM25,GPT-4o-mini,89,7,https://arxiv.org/html/2507.05257v4
+CLINC150,BM25,GPT-4o-mini,89,7,https://arxiv.org/html/2507.05257v4
+NLU,BM25,GPT-4o-mini,84,7,https://arxiv.org/html/2507.05257v4
+TREC-Coarse,BM25,GPT-4o-mini,62,7,https://arxiv.org/html/2507.05257v4
+TREC-Fine,BM25,GPT-4o-mini,53,7,https://arxiv.org/html/2507.05257v4

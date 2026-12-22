@@ -1,0 +1,32 @@
+mode: full
+datasets: [Banking77, CLINC150, NLU, TREC-Coarse, TREC-Fine]
+methods: [B0, B1, M1, M2]
+budgets: [4096]
+chunk_size: 3072
+backend:
+  backend: local
+  protocol: ollama
+  base_url: http://127.0.0.1:11434
+  model_id: qwen3:8b-q4_K_M
+  model_digest: 500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41
+  quantization: Q4_K_M
+  temperature: 0
+  seed: 42
+  max_context: 8192
+  max_new_tokens: 20
+  timeout: 180
+  retries: 2
+  batch_size: 1
+retrieval:
+  alpha: 0.5
+  top_groups: 8
+  local_top_r: 3
+  prototype_terms: 48
+  min_support: 2
+  global_first: 2
+calibration:
+  alphas: [0, 0.5, 1]
+  blocks: 4
+  probes_per_block: 2
+  window: 6
+  minimum_probes: 2

@@ -1,0 +1,97 @@
+{
+  "run_id": "a1dfbca1eecf37a74ba0",
+  "config": {
+    "backend": {
+      "backend": "local",
+      "protocol": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "model_id": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "quantization": "Q4_K_M",
+      "temperature": 0,
+      "seed": 42,
+      "max_context": 8192,
+      "max_new_tokens": 20,
+      "timeout": 180,
+      "retries": 2,
+      "batch_size": 1,
+      "allow_lan": false
+    },
+    "retrieval": {
+      "alpha": 0.5,
+      "top_groups": 8,
+      "local_top_r": 3,
+      "prototype_terms": 48,
+      "min_support": 2,
+      "global_first": 2,
+      "prototype": "compact"
+    },
+    "calibration": {
+      "blocks": 4,
+      "probes_per_block": 2,
+      "alphas": [
+        0,
+        0.5,
+        1
+      ],
+      "window": 6,
+      "minimum_probes": 2
+    },
+    "mode": "full",
+    "datasets": [
+      "Banking77",
+      "CLINC150",
+      "NLU",
+      "TREC-Coarse",
+      "TREC-Fine"
+    ],
+    "methods": [
+      "B0",
+      "B1",
+      "M1",
+      "M2"
+    ],
+    "budgets": [
+      4096
+    ],
+    "chunk_size": 3072,
+    "max_queries": 0,
+    "tokenizer_path": null,
+    "upstream_revision": "538026089d1a8a8eff05121d0db89b388f360eba",
+    "implementation_sha256": "e9cb172958f9b6778f3fd8b8282e3998387a66b2f616a459608760be6d3f221f",
+    "dataset_revision": "7ea066982b140a19337e17e60d45d4076e042faf",
+    "parquet_sha256": "5338753be48f925d03318eed66117286e3489025fabe050a547bd086cd7d79c0",
+    "tokenizer_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "punkt_sha256": {
+      "abbrev_types.txt": "92a3e070f43d9b4c5534758ca40ad7343b04e7e29bfe0c2eb658a39445a4f779",
+      "collocations.tab": "8e2da1225e4dd2cc9dba261ee231ccb134859e21b46006e7f472c5ee269af0cf",
+      "ortho_context.tab": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c",
+      "sent_starters.txt": "f3f8535483e1dba487241b764945168123bca3209a9645e59acd1225dc76edac"
+    },
+    "dataset_configs_sha256": {
+      "Banking77": "c7f072fd2f797d2d9096ad97abd129d195ec773eb6fb11213c17cb62f1142a5b",
+      "CLINC150": "1b50e3755a4c2ba047eb9c77ca789e991ce61d164765bf606c46bb5cfba63c36",
+      "NLU": "d46eecbbfdbda5992bbdee6902cbfef0e65784da27caa01121b1767406dda7c7",
+      "TREC-Coarse": "d750bf9521728a507e2c8e386389c265a6e64d507336f0e572e8ab115a55c98d",
+      "TREC-Fine": "8cba677b6ed6c89e6075fb4c7714c219c603a5a968c40bae7a32fdf1e2e904dd"
+    },
+    "python_version": "3.12.13",
+    "python_hash_seed": "42",
+    "versions": {
+      "datasets": "4.8.5",
+      "nltk": "3.10.4",
+      "rank-bm25": "0.2.2",
+      "tokenizers": "0.22.2",
+      "numpy": "2.5.5"
+    },
+    "lock_sha256": "3176bf3e97a6924e2c55d453bc77cc46f47f332bbce5c9653e4e1a02e5dc8ea8",
+    "model_identity": {
+      "runtime": "ollama",
+      "version": "0.40.19",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "quantization": "Q4_K_M",
+      "size_bytes": 5225388164
+    }
+  }
+}
